@@ -199,9 +199,9 @@ api = "0.7"
     id = "native-image-svm"
     name = "Oracle GraalVM"
     purl = "pkg:generic/graalvm-jdk@25.0.5?arch=amd64"
-    sha256 = "b907d3bdf1eabff6d2b3fcb93ccd44004a0eee66730a28ace0a5b5f5cb2ac46a"
+    sha256 = "b3505b8e8f73726885044820f7de593c7b0273c691286655cdb7ece2a23ad75a"
     stacks = ["*"]
-    uri = "https://gds.oracle.com/api/20220101/artifacts/D31F8D13975942E3993AA792B3944F9F/content"
+    uri = "https://gds.oracle.com/api/20220101/artifacts/3463261B18A64C2A9362B37B7B3CE4A2/content"
     version = "25.0.5"
 
     [[metadata.dependencies.licenses]]
